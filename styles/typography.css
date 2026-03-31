@@ -1,0 +1,127 @@
+/* ============================================
+   TYPOGRAPHY — MonetAllyse Editorial
+   ============================================ */
+
+body {
+  font-family: var(--font-sans);
+  font-size: var(--type-body);
+  line-height: var(--leading-normal);
+  color: var(--color-graphite);
+  background-color: var(--color-white);
+}
+
+::selection {
+  background: var(--color-accent-soft);
+  color: var(--color-ink-warm);
+}
+
+/* --- Headings --- */
+
+.type-display {
+  font-family: var(--font-serif);
+  font-size: var(--type-display);
+  font-weight: 900;
+  line-height: var(--leading-tight);
+  color: var(--color-black);
+  letter-spacing: -0.02em;
+}
+
+h1, .type-h1 {
+  font-family: var(--font-serif);
+  font-size: var(--type-h1);
+  font-weight: 700;
+  line-height: var(--leading-tight);
+  color: var(--color-black);
+  letter-spacing: -0.01em;
+}
+
+h2, .type-h2 {
+  font-family: var(--font-serif);
+  font-size: var(--type-h2);
+  font-weight: 700;
+  line-height: var(--leading-snug);
+  color: var(--color-black);
+}
+
+h3, .type-h3 {
+  font-family: var(--font-serif);
+  font-size: var(--type-h3);
+  font-weight: 700;
+  line-height: var(--leading-snug);
+  color: var(--color-black);
+}
+
+/* --- Labels / Category Tags --- */
+
+.label {
+  font-family: var(--font-sans);
+  font-size: var(--type-label);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--color-steel);
+}
+
+.label--accent {
+  color: var(--color-accent);
+}
+
+/* --- Body Text --- */
+
+.text-body {
+  font-size: var(--type-body);
+  line-height: var(--leading-normal);
+  color: var(--color-graphite);
+}
+
+.text-small {
+  font-size: var(--type-small);
+  line-height: 1.6;
+  color: var(--color-steel);
+}
+
+/* --- Utilities --- */
+
+.text-serif {
+  font-family: var(--font-serif);
+}
+
+.text-sans {
+  font-family: var(--font-sans);
+}
+
+.text-accent {
+  color: var(--color-accent);
+}
+
+.text-italic {
+  font-style: italic;
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* --- Links in body copy --- */
+
+.prose a {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+  transition: color var(--duration-sm) var(--ease-out);
+}
+
+.prose a:hover {
+  color: var(--color-accent-light);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+  border-radius: var(--radius-sm);
+}

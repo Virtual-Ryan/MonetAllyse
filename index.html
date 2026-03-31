@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monet Allyse — Beauty, Wellness &amp; Modern Life</title>
+  <meta name="description" content="Beauty, wellness, and modern life through a high-taste, emotionally intelligent, slightly dangerous feminine lens.">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles/reset.css">
+  <link rel="stylesheet" href="styles/tokens.css">
+  <link rel="stylesheet" href="styles/typography.css">
+  <link rel="stylesheet" href="styles/layout.css">
+  <link rel="stylesheet" href="styles/components.css">
+  <link rel="stylesheet" href="styles/pages.css">
+</head>
+<body>
+
+  <!-- ========== 1. HEADER / NAVIGATION ========== -->
+  <header class="site-header" id="site-header">
+    <div class="container">
+      <nav class="nav">
+        <a href="index.html" class="nav__brand">MONET ALLYSE</a>
+
+        <ul class="nav__links">
+          <li><a href="#featured" class="nav__active">Editorial</a></li>
+          <li><a href="#categories">Beauty</a></li>
+          <li><a href="#categories">Wellness</a></li>
+          <li><a href="#categories">Culture</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="#newsletter" class="nav__subscribe">Subscribe</a></li>
+        </ul>
+
+        <button class="nav__toggle" id="nav-toggle" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </div>
+
+    <!-- Mobile overlay -->
+    <div class="nav__overlay" id="nav-overlay">
+      <a href="#featured">Editorial</a>
+      <a href="#categories">Beauty</a>
+      <a href="#categories">Wellness</a>
+      <a href="#categories">Culture</a>
+      <a href="about.html">About</a>
+      <a href="#newsletter">Subscribe</a>
+    </div>
+  </header>
+
+
+  <!-- ========== 2. HERO STORY ========== -->
+  <section class="hero">
+    <div class="hero__image">
+      <img
+        src="images/self-care-hero.jpg"
+        alt="Editorial portrait introducing the lead self-care feature"
+      >
+    </div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">Volume 01 / Editorial launch</p>
+      <h1 class="hero__title">Self-Care for Busy Bitches</h1>
+      <p class="hero__subtitle">Beyond Bubble Baths and Into the Real World</p>
+      <p class="hero__excerpt">
+        The term "self-care" has been hijacked by Instagram influencers posing with
+        overpriced face masks and luxury retreats. For most of us juggling careers,
+        relationships, and never-ending Netflix queues, self-care needs to be both
+        practical and attainable.
+      </p>
+      <div class="hero__actions">
+        <a href="articles/self-care-for-busy-bitches.html" class="btn btn--primary">Read the Feature</a>
+        <a href="#featured" class="btn btn--text">Browse Latest Stories</a>
+      </div>
+      <div class="hero__ledger" aria-label="Editorial snapshot">
+        <div class="hero__ledger-item">
+          <span class="hero__ledger-label">This week</span>
+          <span class="hero__ledger-value">5 sharp reads</span>
+        </div>
+        <div class="hero__ledger-item">
+          <span class="hero__ledger-label">Point of view</span>
+          <span class="hero__ledger-value">Beauty, wellness, culture</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== 3. EDITOR'S NOTE ========== -->
+  <section class="editors-note">
+    <div class="editors-note__rule"></div>
+    <span class="label label--accent editors-note__label">From the Editor</span>
+    <blockquote class="editors-note__text">
+      Beauty, wellness, and modern life through a high-taste, emotionally intelligent,
+      slightly dangerous feminine lens.
+    </blockquote>
+    <p class="editors-note__byline">— Monet Allyse</p>
+  </section>
+
+
+  <!-- ========== 4. FEATURED GRID ========== -->
+  <section class="section" id="featured">
+    <div class="container">
+      <div class="section-header">
+        <span class="label label--accent">Featured</span>
+        <h2 class="section-title">The Latest</h2>
+        <p class="section-intro">Sharp takes on beauty, boundaries, and the messy art of getting your life together.</p>
+      </div>
+
+      <div class="featured__grid">
+
+        <!-- Large Card -->
+        <article class="card card--large">
+          <a href="articles/champagne-glam.html">
+            <div class="card__image">
+              <img
+                src="images/champagne-glam-hero.jpg"
+                alt="Beauty editorial image for drugstore dupes feature"
+                loading="lazy"
+              >
+            </div>
+            <div class="card__content">
+              <span class="label label--accent card__label">Beauty with Authority</span>
+              <h3 class="card__title">Champagne Glam on a Beer Budget: How to Look Expensive AF with Drugstore Dupes</h3>
+              <p class="card__excerpt">
+                You don't need to drain your savings to look like a million bucks. The beauty aisles
+                of your local drugstore are packed with hidden gems that can dupe even the most high-end products.
+              </p>
+              <span class="card__meta">8 min read</span>
+            </div>
+          </a>
+        </article>
+
+        <!-- Medium Card 1 -->
+        <article class="card card--medium">
+          <a href="articles/pick-my-brain.html">
+            <div class="card__image">
+              <img
+                src="images/pick-my-brain-hero.jpg"
+                alt="Professional portrait for boundaries editorial"
+                loading="lazy"
+              >
+            </div>
+            <div class="card__content">
+              <span class="label label--accent card__label">Personal Editorial</span>
+              <h3 class="card__title">No, You Can't 'Pick My Brain': The Art of Setting Boundaries</h3>
+              <p class="card__excerpt">
+                A sharper take on access, emotional labor, and why politeness is not a business model.
+              </p>
+              <span class="card__meta">6 min read</span>
+            </div>
+          </a>
+        </article>
+
+        <!-- Medium Card 2 -->
+        <article class="card card--medium">
+          <a href="articles/chill-out-overachiever.html">
+            <div class="card__image">
+              <img
+                src="images/chill-out-hero.jpg"
+                alt="Mindfulness editorial image"
+                loading="lazy"
+              >
+            </div>
+            <div class="card__content">
+              <span class="label label--accent card__label">Rituals &amp; Wellness</span>
+              <h3 class="card__title">Chill Out, Overachiever: A Type-A Guide to Mindfulness Without Losing Your Edge</h3>
+              <p class="card__excerpt">
+                Mindfulness without the syrupy language, spiritual cosplay, or lifestyle-performance nonsense.
+              </p>
+              <span class="card__meta">7 min read</span>
+            </div>
+          </a>
+        </article>
+
+        <!-- Small Card 1 -->
+        <article class="card card--small">
+          <a href="articles/unsolicited-life-advice.html">
+            <div class="card__image">
+              <img
+                src="images/unsolicited-life-advice-hero.jpg"
+                alt="Lifestyle editorial image for unsolicited advice story"
+                loading="lazy"
+              >
+            </div>
+            <div class="card__content">
+              <span class="label label--accent card__label">Personal Editorial</span>
+              <h3 class="card__title">Unsolicited Life Advice from Someone Who's Still Figuring It Out</h3>
+              <p class="card__excerpt">
+                Less guru energy, more honest perspective from a life that is still in motion.
+              </p>
+              <span class="card__meta">5 min read</span>
+            </div>
+          </a>
+        </article>
+
+        <!-- Small Card 2 -->
+        <article class="card card--small">
+          <a href="articles/wellness-trends.html">
+            <div class="card__image">
+              <img
+                src="images/wellness-trends-hero.jpg"
+                alt="Wellness trend feature image"
+                loading="lazy"
+              >
+            </div>
+            <div class="card__content">
+              <span class="label label--accent card__label">Rituals &amp; Wellness</span>
+              <h3 class="card__title">I Tried the Latest Wellness Trends So You Don't Have To: Here's the Tea</h3>
+              <p class="card__excerpt">
+                A practical filter for fad-heavy self-improvement culture and the products riding it.
+              </p>
+              <span class="card__meta">6 min read</span>
+            </div>
+          </a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Visual Break -->
+  <div class="container"><hr class="divider"></div>
+
+  <!-- ========== 5. CATEGORY GATEWAYS ========== -->
+  <section class="section section--lg" id="categories">
+    <div class="container">
+      <div class="section-header">
+        <span class="label label--accent">Explore</span>
+        <h2 class="section-title section-title--light">The Edit</h2>
+        <p class="section-intro">Four lenses on the same life. Pick your entry point.</p>
+      </div>
+
+      <div class="categories__grid">
+
+        <div class="category-card category-card--beauty">
+          <a href="articles/champagne-glam.html" class="category-card__image">
+            <img
+              src="images/articles-beauty.jpg"
+              alt="Beauty editorial close-up"
+              loading="lazy"
+            >
+          </a>
+          <div class="category-card__content">
+            <span class="category-card__kicker">Beauty</span>
+            <a href="articles/champagne-glam.html">
+              <h3 class="category-card__title">Beauty with Authority</h3>
+            </a>
+            <p class="category-card__desc">Product edits. Routines. Hot takes. What's actually worth it.</p>
+          </div>
+        </div>
+
+        <div class="category-card category-card--wellness">
+          <a href="articles/self-care-for-busy-bitches.html" class="category-card__image">
+            <img
+              src="images/articles-wellness.jpg"
+              alt="Yoga and wellness ritual"
+              loading="lazy"
+            >
+          </a>
+          <div class="category-card__content">
+            <span class="category-card__kicker">Wellness</span>
+            <a href="articles/self-care-for-busy-bitches.html">
+              <h3 class="category-card__title">Rituals &amp; Wellness</h3>
+            </a>
+            <p class="category-card__desc">Confidence. Discipline. What actually changes your life.</p>
+          </div>
+        </div>
+
+        <div class="category-card category-card--culture">
+          <a href="articles/friendsgiving.html" class="category-card__image">
+            <img
+              src="images/articles-lifestyle.jpg"
+              alt="Fashion and culture street style"
+              loading="lazy"
+            >
+          </a>
+          <div class="category-card__content">
+            <span class="category-card__kicker">Culture</span>
+            <a href="articles/friendsgiving.html">
+              <h3 class="category-card__title">Culture &amp; Taste</h3>
+            </a>
+            <p class="category-card__desc">Trend commentary. Aesthetics. Internet culture. Social reads.</p>
+          </div>
+        </div>
+
+        <div class="category-card category-card--personal">
+          <a href="articles/packing-up.html" class="category-card__image">
+            <img
+              src="images/articles-hero.jpg"
+              alt="Writing and journaling editorial"
+              loading="lazy"
+            >
+          </a>
+          <div class="category-card__content">
+            <span class="category-card__kicker">Personal</span>
+            <a href="articles/packing-up.html">
+              <h3 class="category-card__title">Personal Editorial</h3>
+            </a>
+            <p class="category-card__desc">Columns. Essays. Reinvention arcs. Emotional intelligence.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== 6. FRANCHISE TEASER ========== -->
+  <section class="franchise">
+    <div class="franchise__inner">
+      <span class="label label--accent franchise__label">Every Sunday</span>
+      <h2 class="franchise__title">The Sunday Dispatch</h2>
+      <p class="franchise__desc">
+        A weekly editorial letter. One beauty recommendation. One cultural read.
+        One question worth sitting with. Every Sunday morning.
+      </p>
+      <div class="franchise__preview">
+        <div class="franchise__preview-item">
+          <span class="franchise__preview-label">This week's pick</span>
+          <p class="franchise__preview-text">"The lip liner trick that costs $4 and replaces three products in your bag."</p>
+        </div>
+        <div class="franchise__preview-item">
+          <span class="franchise__preview-label">Cultural read</span>
+          <p class="franchise__preview-text">"Why every woman I know is quietly reorganizing her entire life right now."</p>
+        </div>
+        <div class="franchise__preview-item">
+          <span class="franchise__preview-label">Sitting with</span>
+          <p class="franchise__preview-text">"What would you do differently if nobody was watching?"</p>
+        </div>
+      </div>
+      <a href="#newsletter" class="btn btn--secondary">Subscribe below</a>
+    </div>
+  </section>
+
+
+  <!-- ========== 7. NEWSLETTER SIGNUP ========== -->
+  <section class="newsletter" id="newsletter">
+    <div class="newsletter__inner">
+      <span class="label newsletter__label">Join</span>
+      <h2 class="newsletter__title">The Inner Circle</h2>
+      <p class="newsletter__desc">
+        Weekly dispatches on beauty, wellness, and modern life.
+        No spam. No fluff. Just the good stuff.
+      </p>
+      <div class="newsletter__benefits" aria-label="What you get">
+        <span>Beauty edits</span>
+        <span>Wellness filters</span>
+        <span>Cultural reads</span>
+      </div>
+      <form class="newsletter__form" id="newsletter-form">
+        <input
+          type="email"
+          class="newsletter__input"
+          placeholder="Your email address"
+          required
+          aria-label="Email address"
+        >
+        <button type="submit" class="btn btn--primary">Subscribe</button>
+      </form>
+      <p class="newsletter__note">Free. Unsubscribe anytime. Your inbox deserves better.</p>
+      <p class="newsletter__success" id="newsletter-success">
+        Welcome to the circle, gorgeous.
+      </p>
+    </div>
+  </section>
+
+
+  <!-- ========== 8. READER PROMPT ========== -->
+  <section class="prompt">
+    <div class="prompt__inner">
+      <div class="prompt__intro">
+        <span class="label label--accent prompt__label">Tell Us</span>
+        <p class="prompt__context">The best reader responses are specific, opinionated, and slightly unhinged.</p>
+      </div>
+      <div class="prompt__main">
+        <h2 class="prompt__question">
+          What's the one beauty or wellness rule you swear by — and which one
+          did you break this week?
+        </h2>
+        <form class="prompt__form" id="prompt-form">
+          <textarea class="prompt__textarea" placeholder="Type your take here..." rows="3" aria-label="Your response"></textarea>
+          <button type="submit" class="btn btn--primary">Send Your Take</button>
+        </form>
+        <p class="prompt__success" id="prompt-success">Thanks, gorgeous. We might feature your take.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== 9. FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="footer__grid">
+
+      <div class="footer__brand">
+        <p class="footer__brand-name">MONET ALLYSE</p>
+        <p class="footer__brand-desc">
+          A digital publication with a face, a voice, and a point of view.
+          Written and curated by Monet Allyse.
+        </p>
+      </div>
+
+      <div class="footer__col">
+        <h4 class="footer__heading">Editorial</h4>
+        <ul class="footer__list">
+          <li><a href="index.html#categories">Beauty</a></li>
+          <li><a href="index.html#categories">Wellness</a></li>
+          <li><a href="index.html#categories">Culture</a></li>
+          <li><a href="index.html#categories">Personal</a></li>
+          <li><a href="index.html#featured">The Sunday Dispatch</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4 class="footer__heading">Connect</h4>
+        <ul class="footer__list">
+          <li><a href="https://www.instagram.com/monet.allyse/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.facebook.com/monet.allyse/" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://x.com/MonetAllyse" target="_blank" rel="noopener">X (Twitter)</a></li>
+          <li><a href="mailto:monet.allyse@gmail.com">Email</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer__legal">
+      <p>&copy; 2026 Monet Allyse. All rights reserved.</p>
+    </div>
+  </footer>
+
+
+  <!-- Scripts -->
+  <script src="scripts/main.js"></script>
+
+</body>
+</html>
